@@ -1,5 +1,7 @@
 # pesentiEsp32ClientParcheggio
 
+> ⚠️ this repo is part of a group of repo that connect together so use to have a better understanding of the system before seeing this repo: https://github.com/Laaouatni/pesentiSmartParkingSystem
+
 Firmware PlatformIO per la scheda ESP32 che fa da client hardware del progetto
 di parcheggio Pesenti. Si collega alla rete Wi-Fi e al middleware WebSocket,
 riceve gli aggiornamenti di stato dei posti dalla camera e i comandi
