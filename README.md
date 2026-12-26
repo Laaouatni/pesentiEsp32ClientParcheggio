@@ -1,4 +1,5 @@
 # pesentiEsp32ClientParcheggio
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/pesentiEsp32ClientParcheggio)
 
 > ⚠️ this repo is part of a group of repo that connect together so use to have a better understanding of the system before seeing this repo: https://github.com/Laaouatni/pesentiSmartParkingSystem
 
